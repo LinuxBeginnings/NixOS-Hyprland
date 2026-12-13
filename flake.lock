@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795205587,
-        "narHash": "sha256-CMjvllE/+Ty2QOxrF95do4lFXwVgFuoXotz2BRaNAOY=",
+        "lastModified": 1797114950,
+        "narHash": "sha256-9rYJVNOeffo1ggPfBuWdHPDq9ZdV1duChC6D2SQ+I9A=",
         "ref": "refs/heads/main",
-        "rev": "17436429e916122f3609ec2fff0e5b393c0459ed",
-        "revCount": 12,
+        "rev": "8b4f2f51661e5c9dbf6684a208e2c95ebbc968f2",
+        "revCount": 14,
         "type": "git",
         "url": "https://justaguy.dev/drew/butterpal"
       },
@@ -47,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796392436,
-        "narHash": "sha256-nsdqvA9bfTGSHRV2ixXHzflDCsug/g5JobtidNYRNg4=",
+        "lastModified": 1797101413,
+        "narHash": "sha256-CoGbZF4Rl45NFd4RwRqWKV6umN0Ua4h/yDI7d9tCxew=",
         "owner": "catppuccin",
         "repo": "nix",
-        "rev": "03f1745409304d845eb408645d815c5469ad9939",
+        "rev": "d2b653be78294630715f2a638485fceb24e392a6",
         "type": "github"
       },
       "original": {
@@ -104,11 +104,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795205588,
-        "narHash": "sha256-PrZjh1krQ3/L57kac5tVMInWY0o+LwChZqyFmuh6xKM=",
+        "lastModified": 1797019452,
+        "narHash": "sha256-E20cJmTyRXpynooyBxa6IYtlF5DLW6kgfnDtKBdCacY=",
         "ref": "refs/heads/main",
-        "rev": "39e6070eaa9c1e4594916abc0cd615bdf7e1d608",
-        "revCount": 26,
+        "rev": "c20ddc981a1e46d1b457d8c84a81c59fac2747b7",
+        "revCount": 34,
         "type": "git",
         "url": "https://justaguy.dev/drew/ghee"
       },
@@ -124,37 +124,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "ref": "master",
         "repo": "home-manager",
-        "type": "github"
-      }
-    },
-    "hyprmod": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796403356,
-        "narHash": "sha256-iSMUmuEobtT7V5rARofkDRk9RVyS4Gch4tKGy+TSba0=",
-        "owner": "BlueManCZ",
-        "repo": "hyprmod",
-        "rev": "4a7ce3cf920b277c7a48ba4891ade75785534eed",
-        "type": "github"
-      },
-      "original": {
-        "owner": "BlueManCZ",
-        "repo": "hyprmod",
         "type": "github"
       }
     },
@@ -176,11 +156,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -199,11 +179,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796442931,
-        "narHash": "sha256-TqEYVphr9p7RNjDvKvQvd3O+Us1c2eGW1eFLfx7zp/0=",
+        "lastModified": 1796767873,
+        "narHash": "sha256-x3cu6AZKei3BG8NfQTQ0jX06tDyxgHGB1hl9WzNx1ug=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "070b345db450ac19f7da2c2782c4af59740d5872",
+        "rev": "7a670a66c735f4d27b61975625582d535ae85644",
         "type": "github"
       },
       "original": {
@@ -220,7 +200,6 @@
         "catppuccin": "catppuccin",
         "ghee": "ghee",
         "home-manager": "home-manager",
-        "hyprmod": "hyprmod",
         "nixpkgs": "nixpkgs_2",
         "nixvim": "nixvim",
         "waybar": "waybar"
@@ -266,11 +245,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796242279,
-        "narHash": "sha256-74Vymuo8ExiPUyGjDYEzJxaI6xvqaOARwC6kYTmnWak=",
+        "lastModified": 1797006865,
+        "narHash": "sha256-nLSYwV0n3lexgcA67nP1pPP0WDMaiV6vWQ9g7fgUrOM=",
         "owner": "alexays",
         "repo": "waybar",
-        "rev": "d1144f04c8663eb00443276a2de284f2bb3877d3",
+        "rev": "5be86bc23f09cb9ae8d73cff5c56aa50c669e1cc",
         "type": "github"
       },
       "original": {
