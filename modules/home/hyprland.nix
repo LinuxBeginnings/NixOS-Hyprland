@@ -55,14 +55,21 @@ in {
     #  Hyprland ecosystem
     hypridle
     hyprlang
+    hyprlauncher
     hyprshot
     hyprshutdown
     hyprcursor
     hyprland-qt-support # QML import path referenced by hosts/*/config.nix
+    hyprland-guiutils # successor to hyprland-qtutils (hyprland-dialog, etc.)
+    hyprsunset # night light, used by Hyprsunset.sh
+    hyprpicker # colour picker, used by the waybar module
+    hyprsysteminfo
+    hyprpwcenter # PipeWire control centre
+    hypriv # image viewer
+    hyprpaper # kept available; the dotfiles use awww as the active wallpaper daemon
     nwg-displays
     nwg-dock-hyprland
     nwg-look
-    hyprmod # provided by the hyprmod flake overlay in modules/overlays.nix
 
     #  Wayland desktop tooling
     awww # wallpaper daemon

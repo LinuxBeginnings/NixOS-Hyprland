@@ -107,6 +107,7 @@
     #  Apps
     power-profiles-daemon
     loupe
+    luciole
     appimage-run
     bc
     # To eanble GPU load monitoring in btop
