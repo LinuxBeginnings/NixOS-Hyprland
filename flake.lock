@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797532700,
-        "narHash": "sha256-KtQWrootvAsaZdIkfuRSdylRg50CP9QkuAwh8LIni3w=",
+        "lastModified": 1797794891,
+        "narHash": "sha256-EgZG7ZbHXz6JPX3fdNg2xI65xCAb5DS3T3C3x+MkeSk=",
         "ref": "refs/heads/main",
-        "rev": "d0c84c58e6235be272d04f25f5824c27a2975f04",
-        "revCount": 16,
+        "rev": "961cfb1bc75bf09a5e7e6de03253245302ca9733",
+        "revCount": 17,
         "type": "git",
         "url": "https://justaguy.dev/drew/butterpal"
       },
@@ -104,11 +104,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797624596,
-        "narHash": "sha256-88cP1ibJn3hW0Rrqi+1CvOA2hUNdVc27sFsK4vdhMtE=",
+        "lastModified": 1797871290,
+        "narHash": "sha256-TiWO/Z4QT7N3Xg5v2laHYKvdR8k74LYRetdnBimjHPY=",
         "ref": "refs/heads/main",
-        "rev": "a70c1bd84182cefb6491dee70a77c51048ed26fe",
-        "revCount": 36,
+        "rev": "1c1083b349b22d6baaa52f379f51feff91299d92",
+        "revCount": 44,
         "type": "git",
         "url": "https://justaguy.dev/drew/ghee"
       },
@@ -124,11 +124,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797701612,
-        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+        "lastModified": 1797920665,
+        "narHash": "sha256-yZuW6rHmTeupJsav/wrLQDd98EelpRHY67BN71h4G/A=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+        "rev": "69436795f4d77a0db0af50be012a19f746a44517",
         "type": "github"
       },
       "original": {
