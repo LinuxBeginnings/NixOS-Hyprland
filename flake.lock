@@ -40,6 +40,26 @@
         "url": "https://justaguy.dev/drew/butterpal"
       }
     },
+    "butterpdf": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797875724,
+        "narHash": "sha256-3wnAgw9YmstmEvPeqc50b+hc7wy6hMqhqesa/GhEbgc=",
+        "ref": "refs/heads/main",
+        "rev": "c81775c7a145fe22a09e3fe6f012613fb7aa9155",
+        "revCount": 35,
+        "type": "git",
+        "url": "https://justaguy.dev/drew/butterpdf"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://justaguy.dev/drew/butterpdf"
+      }
+    },
     "catppuccin": {
       "inputs": {
         "nixpkgs": [
@@ -124,11 +144,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797920665,
-        "narHash": "sha256-yZuW6rHmTeupJsav/wrLQDd98EelpRHY67BN71h4G/A=",
+        "lastModified": 1798081427,
+        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "69436795f4d77a0db0af50be012a19f746a44517",
+        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
         "type": "github"
       },
       "original": {
@@ -156,11 +176,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -179,11 +199,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796767873,
-        "narHash": "sha256-x3cu6AZKei3BG8NfQTQ0jX06tDyxgHGB1hl9WzNx1ug=",
+        "lastModified": 1798047562,
+        "narHash": "sha256-sEwuYSlubCO4eXdYEY+uysM3dIaKHN8bCd1wSF6P1SM=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "7a670a66c735f4d27b61975625582d535ae85644",
+        "rev": "073d2ee99c5de9550b2b9ee597abf9dd7eadefca",
         "type": "github"
       },
       "original": {
@@ -197,6 +217,7 @@
       "inputs": {
         "ags": "ags",
         "butterpal": "butterpal",
+        "butterpdf": "butterpdf",
         "catppuccin": "catppuccin",
         "ghee": "ghee",
         "home-manager": "home-manager",

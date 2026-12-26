@@ -175,6 +175,7 @@
     ctop # container top
     ghee # git TUI explorer
     butterpal # wallpaper palette generator for the butter setups
+    butterpdf # PDF view editor from Drew
     erdtree # great tree util run: erd
     lolcat
     lsd # ls replacement util
