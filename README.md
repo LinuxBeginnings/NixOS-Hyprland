@@ -138,10 +138,10 @@ https://github.com/user-attachments/assets/49bc12b2-abaf-45de-a21c-67aacd9bb872
 <details>
 <summary><strong>👋 👋 👋 Requirements </strong></summary>
 
-> [!WARNING] The flake will update system to current unstable branch
+> [!NOTE] The flake follows the NixOS 26.05 stable branch
 
 - You must be running on NixOS 25.11+
-- 26.05+ recommended
+- 26.05 recommended
 - BARE minimum space required is 64GB. 128GB+ is recommended as NixOS is a space-hungry distro
 - Must have installed NIXOS using **GPT partition ** & Boot **UEFI**
 - `/boot` must be at least 1GB. (Some are now recommending 2GB b/c of firmware size increases)

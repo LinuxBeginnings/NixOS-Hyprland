@@ -25,7 +25,7 @@ Notes
 This repo is a NixOS flake that assembles a Hyprland-based desktop and a small Home Manager profile. It intentionally does not ship Hyprland dotfiles; those are pulled by the installer from a separate repository.
 
 - Flake wiring (`flake.nix`)
-    - Inputs: `nixpkgs` (25.11), `home-manager` (25.11), `nixvim`, `alejandra` (formatter), `catppuccin`, and `quickshell`.
+    - Inputs: `nixpkgs` (26.05 stable), `home-manager` (26.05), `nixvim` (26.05), `alejandra` (formatter), `catppuccin`, and `quickshell`.
     - One output: `nixosConfigurations."${host}"`, where `host` is a string set in `flake.nix`. That configuration imports `./hosts/${host}/config.nix` and several local modules under `modules/` (see below), and integrates Home Manager as a NixOS module.
     - Formatter: `formatter.x86_64-linux = alejandra` so `nix fmt` uses Alejandra.
 

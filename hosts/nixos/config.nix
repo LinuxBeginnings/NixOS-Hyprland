@@ -255,7 +255,6 @@ in {
   #};
 
   # Extra Logitech Support
-  programs.solaar.enable = false;
   hardware = {
     logitech.wireless.enable = false;
     #logitech.wireless.enableGraphical = false;

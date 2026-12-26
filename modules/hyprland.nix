@@ -15,10 +15,11 @@
 #  entry point, so Home Manager's wayland.windowManager.hyprland module must
 #  stay disabled: it always writes ~/.config/hypr/hyprland.conf, which Hyprland
 #  would then load in preference to hyprland.lua.
-{ pkgs
-, lib
-, inputs
-, ...
+{
+  pkgs,
+  lib,
+  inputs,
+  ...
 }: {
   programs.hyprland = {
     enable = true;
@@ -36,30 +37,28 @@
 
   # Polkit authentication agent for the Hyprland session.
   # Prefers hyprpolkitagent, falls back to mate-polkit.
-  systemd.user.services.polkit-agent =
-    let
-      polkitAgentScript = pkgs.writeShellScript "polkit-agent" ''
-        if [ -x "${lib.getExe pkgs.hyprpolkitagent}" ]; then
-          exec "${lib.getExe pkgs.hyprpolkitagent}"
-        fi
-        if [ -x "${lib.getExe' pkgs.mate-polkit "polkit-mate-authentication-agent-1"}" ]; then
-          exec "${lib.getExe' pkgs.mate-polkit "polkit-mate-authentication-agent-1"}"
-        fi
-        echo "No supported polkit agent found." >&2
-        exit 1
-      '';
-    in
-    {
-      description = "Polkit authentication agent";
-      after = [ "graphical-session.target" ];
-      partOf = [ "graphical-session.target" ];
-      wantedBy = [ "default.target" ];
-      serviceConfig = {
-        ExecStart = polkitAgentScript;
-        Restart = "on-failure";
-        RestartSec = 1;
-      };
+  systemd.user.services.polkit-agent = let
+    polkitAgentScript = pkgs.writeShellScript "polkit-agent" ''
+      if [ -x "${lib.getExe pkgs.hyprpolkitagent}" ]; then
+        exec "${lib.getExe pkgs.hyprpolkitagent}"
+      fi
+      if [ -x "${lib.getExe' pkgs.mate-polkit "polkit-mate-authentication-agent-1"}" ]; then
+        exec "${lib.getExe' pkgs.mate-polkit "polkit-mate-authentication-agent-1"}"
+      fi
+      echo "No supported polkit agent found." >&2
+      exit 1
+    '';
+  in {
+    description = "Polkit authentication agent";
+    after = ["graphical-session.target"];
+    partOf = ["graphical-session.target"];
+    wantedBy = ["default.target"];
+    serviceConfig = {
+      ExecStart = polkitAgentScript;
+      Restart = "on-failure";
+      RestartSec = 1;
     };
+  };
 
   # Session-level helpers that the programs.hyprland module does not provide on
   # its own, plus the agents the unit above falls back to. Everything else that
@@ -70,5 +69,4 @@
     mate-polkit # fallback agent used by the unit above
     kdePackages.polkit-kde-agent-1 # alternative agent kept available
   ];
-
 }

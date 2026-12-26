@@ -8,11 +8,11 @@
   description = "KoolDots -- NixOS-Hyprland";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    home-manager.url = "github:nix-community/home-manager/master";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nixvim = {
-      url = "github:nix-community/nixvim/main";
+      url = "github:nix-community/nixvim/nixos-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -27,21 +27,27 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    #  AGS v1 is pinned to an older nixpkgs because it still uses
+    #  nodePackages.typescript, which nixpkgs 26.05 removed.
+    nixpkgs-ags.url = "github:nixos/nixpkgs/nixos-24.11";
+
     ags = {
       type = "github";
       owner = "aylur";
       repo = "ags";
       ref = "v1";
+      inputs.nixpkgs.follows = "nixpkgs-ags";
     };
 
     catppuccin = {
-      url = "github:catppuccin/nix";
+      url = "github:catppuccin/nix/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     #  ghee - git, as a place you leave open (packaged by upstream)
+    #  v0.1.6 is the last tag built with zig_0_16, which 26.05 ships
     ghee = {
-      url = "git+https://justaguy.dev/drew/ghee";
+      url = "git+https://justaguy.dev/drew/ghee?ref=refs/tags/v0.1.6";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -107,7 +113,7 @@
           ./modules/quickshell.nix # quickshell module
           ./modules/hyprland.nix # Hyprland session (enable, polkit agent, session pkgs)
           ./modules/packages.nix # Software packages
-          # Allow broken packages (temporary fix for broken CUDA in nixos-unstable)
+          # Allow broken packages (btop CUDA build needs this)
           {nixpkgs.config.allowBroken = true;}
           ./modules/fonts.nix # Fonts packages
           ./modules/portals.nix # portal

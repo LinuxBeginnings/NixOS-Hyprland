@@ -28,12 +28,12 @@ in {
       "--no-bold"
     ];
     # File-specific options via environment variables
-    fileWidget.options = [
+    fileWidgetOptions = [
       "--preview='bat --style=numbers --color=always --line-range :500 {}'"
       "--preview-window=right:60%:wrap"
     ];
     # History-specific options (keep it simple for Ctrl+R)
-    historyWidget.options = [
+    historyWidgetOptions = [
       "--prompt='history> '"
     ];
   };

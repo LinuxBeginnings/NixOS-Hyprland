@@ -60,12 +60,11 @@ in {
     hyprshutdown
     hyprcursor
     hyprland-qt-support # QML import path referenced by hosts/*/config.nix
-    hyprland-guiutils # successor to hyprland-qtutils (hyprland-dialog, etc.)
+    hyprland-qtutils # hyprland-dialog, etc. (hyprland-guiutils on 26.11+)
     hyprsunset # night light, used by Hyprsunset.sh
     hyprpicker # colour picker, used by the waybar module
     hyprsysteminfo
     hyprpwcenter # PipeWire control centre
-    hypriv # image viewer
     hyprpaper # kept available; the dotfiles use awww as the active wallpaper daemon
     nwg-displays
     nwg-dock-hyprland
