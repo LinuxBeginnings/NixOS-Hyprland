@@ -11,7 +11,8 @@
   config,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.local.hardware-clock;
 in {
   options.local.hardware-clock = {

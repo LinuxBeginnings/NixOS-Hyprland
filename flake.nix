@@ -27,13 +27,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    ags = {
-      type = "github";
-      owner = "aylur";
-      repo = "ags";
-      ref = "v1";
-    };
-
     catppuccin = {
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -55,7 +48,6 @@
   outputs = inputs @ {
     self,
     nixpkgs,
-    ags,
     ...
   }: let
     system = "x86_64-linux";

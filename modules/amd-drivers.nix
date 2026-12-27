@@ -11,7 +11,8 @@
   config,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.drivers.amdgpu;
 in {
   options.drivers.amdgpu = {

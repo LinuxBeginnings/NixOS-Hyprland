@@ -6,10 +6,11 @@
 # ==================================================
 #  Hyprland-specific packages and the session itself now live in
 #  modules/hyprland.nix and modules/home/hyprland.nix.
-{ pkgs
-, inputs
-, host
-, ...
+{
+  pkgs,
+  inputs,
+  host,
+  ...
 }: {
   services.power-profiles-daemon.enable = true;
 
@@ -154,7 +155,7 @@
     lazygit
     libappindicator
     libnotify
-    (mpv.override { scripts = [ mpvScripts.mpris ]; }) # with tray
+    (mpv.override {scripts = [mpvScripts.mpris];}) # with tray
     nvtopPackages.full
     openssl # required by Rainbow borders
     pciutils
@@ -168,8 +169,6 @@
     yad
     yazi
     yt-dlp
-
-    (inputs.ags.packages.${pkgs.stdenv.hostPlatform.system}.default)
 
     # Utils
     ctop # container top

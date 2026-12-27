@@ -4,10 +4,10 @@
 #  License: GNU GPLv3
 #  SPDX-License-Identifier: GPL-3.0-or-later
 # ==================================================
-{ inputs, ... }: {
+{inputs, ...}: {
   nixpkgs.overlays = [
     (final: prev: {
-      waybar-weather = final.callPackage ../pkgs/waybar-weather.nix { };
+      waybar-weather = final.callPackage ../pkgs/waybar-weather.nix {};
     })
 
     #  Packages from the justaguylinux flake inputs (justaguy.dev/drew).
@@ -28,10 +28,10 @@
     #  skips cargoUseSystemLibs for this package, so the crates build bundled
     #  again. Drop an entry once nixpkgs fixes the package upstream.
     (final: prev: {
-      mcat-unwrapped = prev.mcat-unwrapped.overrideAttrs { dontCargoUseSystemLibs = true; };
+      mcat-unwrapped = prev.mcat-unwrapped.overrideAttrs {dontCargoUseSystemLibs = true;};
       #  mcat is a makeWrapper script with the unwrapped store path baked in, so
       #  it needs rebuilding against the patched package too.
-      mcat = prev.mcat.override { mcat-unwrapped = final.mcat-unwrapped; };
+      mcat = prev.mcat.override {mcat-unwrapped = final.mcat-unwrapped;};
     })
   ];
 }

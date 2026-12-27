@@ -303,10 +303,6 @@ Hope you enjoy! 🎉
 
 - on this repo [`KooL's NIXOS Configs`](https://github.com/LinuxBeginnings/NixOS-configs)
 
-🎞️ AGS Overview DEMO
-
-- in case you wonder, here is a short demo of AGS overview [Youtube LINK](https://youtu.be/zY5SLNPBJTs)
-
 ⌨ Keybinds
 
 - Keybinds [`CLICK`](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Keybinds)
