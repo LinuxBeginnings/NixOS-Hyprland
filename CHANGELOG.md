@@ -9,6 +9,8 @@ A technical record of notable changes. Dates are in UTC.
         - Quickshell is already integrated for desktop overview via `modules/quickshell.nix` and `modules/home/overview/`
         - Dropped `inputs.ags` flake input and removed `ags` package from `modules/packages.nix`
 
+---
+
 ## Nov 2026
 
 - Added:
