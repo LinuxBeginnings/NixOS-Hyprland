@@ -241,6 +241,7 @@
     vlc
 
     # Terminals
+    foot
     ghostty
     kitty
     wezterm

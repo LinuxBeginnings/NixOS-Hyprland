@@ -1,6 +1,7 @@
 {...}: {
   imports = [
     ./terminals/tmux.nix
+    ./terminals/foot.nix
     #./terminals/ghostty.nix
     ./editors/nixvim.nix
     ./editors/micro.nix

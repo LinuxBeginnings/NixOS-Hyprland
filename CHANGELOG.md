@@ -2,6 +2,17 @@
 
 A technical record of notable changes. Dates are in UTC.
 
+## Jan 2027
+
+- Added:
+    - Foot terminal integration supporting dynamic theming and Control Center management (Approach B)
+        - added `modules/home/terminals/foot.nix` with `programs.foot.enable = true` and `server.enable = false`
+        - omitted `programs.foot.settings` so Home Manager does not write an immutable `foot.ini`, keeping `~/.config/foot/foot.ini` and `~/.config/hypr/UserConfigs/foot.ini` fully mutable for Quickshell Control Center and `Foot_themes.sh`
+        - imported `./terminals/foot.nix` into `modules/home/default.nix`
+        - added `foot` to system packages in `modules/packages.nix`
+
+---
+
 ## Dec 2026
 
 - Removed:
